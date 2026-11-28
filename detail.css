@@ -1,0 +1,37 @@
+/* Gaya khusus halaman detail proyek (proyek.html) */
+#detail{padding-top:16px;padding-bottom:24px}
+.d-hero{padding:56px;border-radius:24px;color:#fff;margin-bottom:32px;border:1px solid rgba(255,255,255,.1);
+  background:radial-gradient(120% 90% at 85% 10%,var(--c2),transparent 60%),var(--c1)}
+.d-hero h1{font:800 clamp(2rem,5vw,3.2rem)/1.05 var(--display);letter-spacing:-.025em;margin:16px 0 10px}
+.d-period{font-weight:600;opacity:.9}
+.d-lead{margin-top:16px;max-width:42em;font-size:1.05rem;color:rgba(255,255,255,.9)}
+.d-hero .tags{display:flex;flex-wrap:wrap;gap:8px}
+.d-hero .tags span{padding:3px 12px;border-radius:999px;background:rgba(255,255,255,.18);font-size:.8rem;font-weight:600}
+.d-block{padding:24px 0 8px}
+.d-block h2{font-size:1.6rem;margin-bottom:20px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.shots figure{margin:0;padding:12px;border-radius:20px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center}
+.shots img{width:100%;max-height:480px;object-fit:contain;border-radius:12px}
+.d-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding:32px 0}
+.d-cols .box{grid-column:auto}
+.d-cols ul{margin:0;padding-left:18px;color:var(--muted)}
+.d-cols li{margin-bottom:6px}
+.d-pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:16px 0 32px}
+@media (max-width:560px){.d-hero{padding:32px 22px}}
+.d-cols .box:first-child{background:var(--surface);border-color:var(--line)}
+
+/* Manual book (PDF) */
+.pdf-card{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:20px 24px;border-radius:20px;background:var(--surface);border:1px solid var(--line);margin-bottom:16px}
+.pdf-ico{width:48px;height:56px;border-radius:8px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font:800 .8rem var(--display);flex:none}
+.pdf-info h3{font-size:1.05rem}
+.pdf-info p{color:var(--muted);font-size:.92rem}
+.pdf-actions{margin-left:auto;display:flex;flex-wrap:wrap;gap:10px}
+.pdf-frame{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.pdf-frame iframe{display:block;width:100%;height:80vh;min-height:520px;max-height:900px;border:0}
+.pdf-note{margin-top:12px;color:var(--muted);font-size:.85rem}
+@media (max-width:700px){.pdf-frame{display:none}.pdf-actions{margin-left:0}}
+
+/* Tombol kembali berupa ikon */
+.links a.back-ico{display:grid;place-items:center;width:38px;height:38px;padding:0;color:var(--ink)}
+.links a.back-ico:hover{background:var(--accent-soft);color:var(--accent)}
+.d-lead{white-space:pre-line}

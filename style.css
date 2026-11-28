@@ -1,0 +1,200 @@
+/* ====== Warna & font: ubah di sini untuk mengganti tema ====== */
+:root{
+  --bg:#FBF7F8; --surface:#FFFFFF; --ink:#300312; --muted:#6E5560;
+  --line:#EADDE2; --accent:#300312; --accent-soft:#F3E3E8; --on-accent:#fff;
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#12040A; --surface:#1E0A12; --ink:#F7ECEF; --muted:#C2A4AE;
+        --line:#3A1A25; --accent:#E8A0B2; --accent-soft:#3A1522; --on-accent:#300312}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+main{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:56px 0}
+h2{font:800 clamp(1.9rem,4vw,2.6rem)/1.1 var(--display);letter-spacing:-.02em;margin-bottom:32px}
+h3{font:700 1.2rem/1.3 var(--display)}
+.meta{color:var(--muted);font-size:.88rem;font-weight:500;white-space:nowrap}
+
+/* Navigasi melayang */
+.nav-wrap{position:sticky;top:0;z-index:20;padding:14px 16px;pointer-events:none}
+.nav{pointer-events:auto;max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:8px 10px 8px 8px;border-radius:999px;background:color-mix(in srgb,var(--surface) 80%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line)}
+.logo{width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;
+  font:800 .9rem var(--display);text-decoration:none;flex:none}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links a{padding:7px 14px;border-radius:999px;color:var(--muted);text-decoration:none;font-weight:500;font-size:.92rem;white-space:nowrap;transition:background .2s,color .2s}
+.links a:hover{color:var(--ink)}
+.links a.active{background:var(--accent-soft);color:var(--accent)}
+
+/* Tombol */
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:12px 24px;border-radius:999px;
+  text-decoration:none;font-weight:600;font-size:.95rem;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.light{background:#fff;color:#300312}
+.btn.outline{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;padding:72px 0 48px;position:relative}
+.hero::before{content:"";position:absolute;z-index:-1;right:-5%;top:0;width:480px;height:480px;border-radius:50%;
+  background:radial-gradient(circle,var(--accent-soft),transparent 68%)}
+.hello{color:var(--accent);font-weight:600;margin-bottom:8px}
+.hero h1{font:800 clamp(2.8rem,8vw,5.6rem)/.98 var(--display);letter-spacing:-.035em;max-width:9em}
+.hero .lead{margin-top:24px;max-width:34em;font-size:1.15rem;color:var(--muted)}
+.avatar{width:220px;height:220px;border-radius:44% 56% 52% 48%/50% 46% 54% 50%;object-fit:cover;
+  background:linear-gradient(135deg,var(--accent),#C9718A);color:#fff;display:grid;place-items:center;font:800 4rem var(--display)}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;position:relative;margin-left:6px}
+.timeline::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline>li{position:relative;padding:0 0 36px 32px}
+.timeline>li::before{content:"";position:absolute;left:-5px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.org{color:var(--accent);font-weight:600;font-size:.95rem}
+.timeline ul{margin:10px 0 0 18px;color:var(--muted);max-width:40em}
+.timeline ul li{margin-bottom:4px}
+
+/* ===== Banner proyek + mockup HP ===== */
+.banner{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;
+  min-height:340px;margin-bottom:32px;padding:36px 36px 0;border-radius:24px;color:#fff;
+  background:radial-gradient(120% 90% at 85% 10%,var(--c2),transparent 60%),var(--c1)}
+.banner-text{padding-bottom:36px}
+.banner h3{font:800 clamp(1.3rem,2.4vw,1.7rem)/1.1 var(--display);letter-spacing:-.02em;margin:14px 0 12px}
+.banner p{color:rgba(255,255,255,.88);max-width:30em}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:3px 12px;border-radius:999px;background:rgba(255,255,255,.18);font-size:.8rem;font-weight:600;color:#fff}
+.banner .result{margin:16px 0 24px;font-weight:600;color:#fff}
+.banner.flip .banner-text{order:2}
+
+.phones{display:flex;justify-content:center;gap:20px;align-self:end}
+.phone{position:relative;width:min(150px,40%);aspect-ratio:9/19.5;padding:7px;border-radius:36px;background:#0A0A12;
+  box-shadow:0 0 0 2px #2A2A38,0 30px 60px -10px rgba(0,0,0,.45);transform:translateY(14%) rotate(-3deg);flex:none}
+.phone:nth-child(2){transform:translateY(24%) rotate(3deg)}
+.phone::before{content:"";position:absolute;top:14px;left:50%;translate:-50% 0;width:30%;height:16px;border-radius:99px;background:#0A0A12;z-index:2}
+.screen{position:relative;height:100%;border-radius:29px;overflow:hidden;background:#EEF0FA;display:grid;place-items:center;
+  text-align:center;color:#6B7192;font-size:.7rem;line-height:1.4}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+
+/* ===== Mockup browser + HP (khusus banner proyek website) ===== */
+.devices{position:relative;align-self:end;width:100%;max-width:540px;margin:0 auto}
+.browser{width:92%;border-radius:14px 14px 0 0;overflow:hidden;background:#1E1523;transform:translateY(10%);
+  box-shadow:0 0 0 1px rgba(255,255,255,.14),0 30px 60px -12px rgba(0,0,0,.5)}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#2A1F30}
+.bar i{width:9px;height:9px;border-radius:50%;background:#FF5F57}
+.bar i:nth-child(2){background:#FEBC2E}.bar i:nth-child(3){background:#28C840}
+.url{margin-left:10px;flex:1;max-width:240px;padding:3px 12px;border-radius:99px;background:rgba(255,255,255,.09);
+  color:rgba(255,255,255,.6);font-size:.7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.viewport{position:relative;aspect-ratio:16/10;background:#EEF0FA;display:grid;place-items:center;text-align:center;
+  color:#6B7192;font-size:.72rem;line-height:1.4}
+.viewport img,.mscreen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.mini-phone{position:absolute;z-index:2;right:0;bottom:-6%;width:24%;aspect-ratio:9/19.5;padding:5px;border-radius:22px;
+  background:#0A0A12;transform:rotate(3deg);box-shadow:0 0 0 1.5px #2A2A38,0 24px 40px -8px rgba(0,0,0,.55)}
+.mini-phone::before{content:"";position:absolute;top:9px;left:50%;translate:-50% 0;width:30%;height:8px;border-radius:99px;background:#0A0A12;z-index:2}
+.mscreen{position:relative;height:100%;border-radius:17px;overflow:hidden;background:#EEF0FA;display:grid;place-items:center;
+  text-align:center;color:#6B7192;font-size:.55rem;line-height:1.3}
+.banner.flip .browser{margin-left:auto}
+.banner.flip .mini-phone{right:auto;left:0;transform:rotate(-3deg)}
+@media (max-width:560px){.mini-phone{width:27%}.url{font-size:.62rem}}
+
+/* ===== Banner proyek mobile: HP utuh di tengah + ornamen samping ===== */
+.banner.mob .phones{position:relative;align-self:center;align-items:center;margin-bottom:36px;min-height:300px}
+.banner.mob .phones::before{content:"";position:absolute;left:50%;top:50%;width:360px;height:360px;translate:-50% -50%;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.22),transparent)}
+.banner.mob .ring{position:absolute;left:50%;top:50%;width:300px;height:300px;translate:-50% -50%;border-radius:50%;
+  border:1px solid rgba(255,255,255,.2)}
+.banner.mob .ring.r2{width:430px;height:430px;border-color:rgba(255,255,255,.1)}
+.banner.mob .dots{position:absolute;right:2%;top:4%;width:96px;height:96px;opacity:.55;
+  background-image:radial-gradient(rgba(255,255,255,.55) 1.5px,transparent 1.7px);background-size:14px 14px}
+.banner.mob .phones::after{content:"";position:absolute;left:2%;bottom:4%;width:96px;height:96px;opacity:.4;
+  background-image:radial-gradient(rgba(255,255,255,.55) 1.5px,transparent 1.7px);background-size:14px 14px}
+.banner.mob .phones .phone{position:relative;z-index:2;width:170px;aspect-ratio:auto;transform:none;
+  box-shadow:0 0 0 2px #2A2A38,0 40px 70px -12px rgba(0,0,0,.55)}
+.banner.mob .screen{height:auto;min-height:300px;display:block}
+.banner.mob .screen img{position:relative;z-index:1;display:block;width:100%;height:auto;object-fit:initial}
+.banner.mob .screen span{position:absolute;inset:0;display:grid;place-items:center}
+
+/* kartu kaca melayang di samping HP */
+.fc{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:16px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 14px 30px -10px rgba(0,0,0,.35);
+  animation:drift 6s ease-in-out infinite}
+.fc i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.4);flex:none;display:grid;place-items:center;
+  color:#fff;font:700 .8rem var(--sans);font-style:normal}
+.fc i.ok::before{content:"\2713"}
+.fc b{display:block;height:6px;width:64px;border-radius:99px;background:rgba(255,255,255,.45)}
+.fc b+b{width:42px;margin-top:6px}
+.fc:has(b+b){flex-wrap:wrap;width:132px}
+.fc:has(b+b) b{flex:1 0 60px}
+.fc1{right:calc(50% + 78px);top:20%}
+.fc2{left:calc(50% + 78px);bottom:18%;animation-delay:-3s}
+@keyframes drift{50%{transform:translateY(-8px)}}
+@media (max-width:560px){
+  .banner.mob .phones .phone{width:150px}
+  .banner.mob .ring{width:260px;height:260px}.banner.mob .ring.r2{width:360px;height:360px}
+  .fc1{right:calc(50% + 68px)}.fc2{left:calc(50% + 68px)}
+}
+@media (max-width:480px){.fc{display:none}}
+@media (prefers-reduced-motion:reduce){.fc{animation:none}}
+
+/* Pendidikan */
+.edu{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.edu:last-child{border-bottom:1px solid var(--line)}
+.edu p{color:var(--muted);margin-top:4px}
+
+/* Bento keahlian */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.box{grid-column:span 3;padding:28px;border-radius:24px;background:var(--surface);border:1px solid var(--line)}
+.box:first-child{grid-column:span 4;background:var(--accent-soft);border-color:transparent}
+.box:nth-child(2){grid-column:span 2}
+.box h3{margin-bottom:8px;font-size:1.05rem}
+.box p{color:var(--muted)}
+
+/* Ajakan kontak */
+.cta{padding:56px;border-radius:32px;color:#F7ECEF;
+  background:radial-gradient(120% 100% at 90% 0%,rgba(201,113,138,.18),transparent 60%),#450A1E;
+  border:1px solid rgba(255,255,255,.08)}
+.cta h2{margin-bottom:12px}
+.cta p{color:rgba(247,236,239,.75)}
+.cta .btn.light{background:#F7ECEF;color:#572233}
+.cta .btn.outline{background:transparent;color:#F7ECEF;box-shadow:inset 0 0 0 1.5px rgba(247,236,239,.35)}
+
+/* Responsif */
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:40px}
+  .avatar{width:140px;height:140px;font-size:2.6rem;order:-1}
+  .banner{grid-template-columns:1fr;padding:36px 28px 0}
+  .banner.flip .banner-text{order:0}
+  .banner-text{padding-bottom:12px}
+  .phones{margin-top:12px}
+  .phone{width:min(190px,44%)}
+  .bento .box,.box:first-child,.box:nth-child(2){grid-column:span 6}
+  .cta{padding:36px 28px}
+}
+@media (max-width:560px){
+  .edu{grid-template-columns:1fr;gap:4px}
+  .logo{display:none}.nav{padding:6px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ===== Samakan tinggi semua banner proyek ===== */
+@media (min-width:861px){
+  .banner{min-height:450px}                       /* ubah angka ini untuk tinggi banner */
+}
+
+/* ===== Banner website: jendela browser utuh, tidak terpotong ===== */
+.banner:not(.mob) .devices{align-self:center;margin-bottom:36px;isolation:isolate}
+.banner:not(.mob) .browser{width:100%;transform:none;border-radius:14px}
+.banner:not(.mob) .viewport img{object-fit:contain;object-position:top center}
+.banner:not(.mob) .devices::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:130%;aspect-ratio:1;translate:-50% -50%;
+  border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.2),transparent)}
+.banner:not(.mob) .devices::after{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:112%;aspect-ratio:1;translate:-50% -50%;
+  border-radius:50%;border:1px solid rgba(255,255,255,.16)}
+
+/* ===== Card sertifikat dan penghargaan: memanjang penuh ===== */
+.bento .box:last-child{grid-column:span 6}

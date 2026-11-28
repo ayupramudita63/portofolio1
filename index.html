@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nama Lengkap Anda – Portofolio Pengalaman</title>
+<meta name="description" content="Portofolio pengalaman organisasi, magang, dan proyek.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Navigasi utama">
+    <a class="logo" href="#top">NA</a>
+    <div class="links">
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hello">Halo, saya</p>
+      <h1>AYU PRAMUDITA</h1>
+      <p class="lead">Saya merupakan mahasiswa semester 6 Program Studi D4 Teknik Informatika di Politeknik Negeri Jember dengan IPK kumulatif 3,70. Memiliki ketertarikan dan pengalaman dalam bidang UI/UX Design, Front-End Development, dan Quality Assurance. Saya memiliki pemahaman mengenai pengembangan antarmuka aplikasi dan website serta pengujian fungsionalitas perangkat lunak..</p>
+      <p class="lead">Dalam pengembangan proyek, saya menggunakan beberapa bahasa pemrograman seperti HTML, PHP, Dart, Python, dan Java, serta tools pendukung seperti Flutter, Laravel, Figma, dan MySQL. Saya memiliki semangat untuk terus mengembangkan kemampuan, mempelajari teknologi baru, serta berkontribusi dalam pengembangan solusi digital yang bermanfaat.</p>
+      <div class="actions">
+        <a class="btn" href="assets/CV%20ayupramudita.pdf" target="_blank" rel="noopener">Lihat CV</a>
+        <a class="btn ghost" href="#proyek">Lihat proyek</a>
+      </div>
+    </div>
+    <img class="avatar" src="assets/foto.png" alt="Foto profil">
+  </section>
+
+  <!-- ========== PENGALAMAN ========== -->
+  <section id="pengalaman">
+    <h2>Pengalaman</h2>
+    <ol class="timeline">
+      <li>
+        <div class="meta">Feb 2026 – Jun 2026</div>
+        <h3>AI Engineer – Independent Study</h3>
+        <p class="org">Pijak in Collaboration with IBM Skillsbuild x Dicoding</p>
+        <p class="desc">Mengikuti program Studi Independen melalui beasiswa PIJAK yang berkolaborasi dengan IBM SkillsBuild dan menggunakan platform Dicoding, dengan fokus pembelajaran pada bidang Artificial Intelligence (AI) Engineer.</p>
+        <ul>
+          <li>Mengikuti pembelajaran terstruktur di bidang Artificial Intelligence.</li>
+          <li>Mempelajari materi dan teknologi sesuai kurikulum program.</li>
+          <li>Menyelesaikan rangkaian pembelajaran dan project hingga memperoleh sertifikat kelulusan.</li>
+        </ul>
+      </li>
+      <li>
+        <div class="meta">Jul 2026 – Nov 2026</div>
+        <h3>Mobile Developer Intern</h3>
+        <p class="org">PT. Otak Kanan, Surabaya</p>
+        <p class="desc">Mengembangkan aplikasi mobile untuk pelanggan Coffee Paste pada sistem Point of Sale (POS) menggunakan Flutter dengan fokus pada pengembangan Front-End.</p>
+        <ul>
+          <li>Mengembangkan antarmuka aplikasi mobile customer Coffee Paste menggunakan Flutter.</li>
+          <li>Mengimplementasikan berbagai fitur aplikasi sesuai kebutuhan proyek.</li>
+          <li>Berkolaborasi dengan tim dalam proses pengembangan aplikasi.</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ========== PROYEK (banner + mockup HP) ==========
+       Setiap proyek = satu <article class="banner">. Salin satu blok untuk menambah proyek.
+       Warna banner: ubah nilai --c1 dan --c2 pada atribut style.
+       Screenshot: taruh di folder assets/ lalu sesuaikan nama file pada <img src>. -->
+  <section id="proyek" class="wide">
+    <h2>Project Perkuliahan</h2>
+
+    <article class="banner" style="--c1:#5A1A31;--c2:#9C4A64">
+      <div class="banner-text">
+        <p class="tags"><span>Desktop</span><span>SIPUM</span><span>UMKM</span></p>
+        <h3>Aplikasi Desktop SIPUM</h3>
+        <p>Aplikasi berbasis Desktop yang dirancang untuk pembukuan UMKM makanan martalum (Martabak Lumpia) </p>
+        <p class="result">Sept 2023 - Des 2023</p>
+        <a class="btn light" href="proyek.html?p=1">Lihat Detail</a>
+      </div>
+      <div class="devices">
+        <div class="browser">
+          <div class="bar"><i></i><i></i><i></i><span class="url">proyek-anda.com</span></div>
+          <div class="viewport" style="aspect-ratio:1280/720"><img src="assets/proyek1.png" alt="Tampilan desktop proyek 1" onerror="this.remove()"><span>assets/proyek1.png</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="banner flip" style="--c1:#4A2542;--c2:#86507C">
+      <div class="banner-text">
+        <p class="tags"><span>Desktop</span><span>SCANDYLAND</span><span>UMKM</span></p>
+        <h3>Aplikasi Desktop SCANDYLAND</h3>
+        <p>Aplikasi Laundry berbasis Desktop yang dirancang untuk membantu pengelolaan data dan transaksi penjualan di sebuah bisnis/UMKM.</p>
+        <p class="result">Feb 2024 - Jun 2024</p>
+        <a class="btn light" href="proyek.html?p=2">Lihat Detail</a>
+      </div>
+      <div class="devices">
+        <div class="browser">
+          <div class="bar"><i></i><i></i><i></i><span class="url">proyek-anda.com</span></div>
+          <div class="viewport" style="aspect-ratio:1080/768"><img src="assets/proyek2.png" alt="Tampilan desktop proyek 2" onerror="this.remove()"><span>assets/proyek2.png</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="banner mob" style="--c1:#1F3F45;--c2:#4F8088">
+      <div class="banner-text">
+        <p class="tags"><span>Mobile</span><span>E-Lades</span><span>Persuratan</span></p>
+        <h3>Aplikasi E-Lades V 1.0</h3>
+        <p>Aplikasi E-Lades (E-Layang Desa) versi 1.0 merupakan aplikasi Persuratan Desa. Aplikasi ini berbasis mobile dan website.</p>
+        <p class="result">Sept 2024 - Des 2024</p>
+        <a class="btn light" href="proyek.html?p=3">Lihat Detail</a>
+      </div>
+      <div class="phones">
+        <span class="ring"></span><span class="ring r2"></span><span class="dots"></span>
+        <div class="fc fc1"><i></i><b></b><b></b></div>
+        <div class="fc fc2"><i class="ok"></i><b></b></div>
+        <div class="phone"><div class="screen"><img src="assets/proyek3.png" alt="Tampilan aplikasi proyek 3" onerror="this.remove()"><span>assets/<br>proyek3.png</span></div></div>
+      </div>
+    </article>
+
+    <article class="banner flip mob" style="--c1:#5A4220;--c2:#A8854A">
+      <div class="banner-text">
+        <p class="tags"><span>Mobile</span><span>E-Lades</span><span>Persuratan</span></p>
+        <h3>Aplikasi E-Lades V 2.0</h3>
+        <p>Aplikasi E-Lades (E-Layang Desa) versi 2.0 merupakan aplikasi Persuratan Desa untuk memudahkan masyarakat dalam pengajuan surat.</p>
+        <p class="result">Feb 2025 - Mei 2025</p>
+        <a class="btn light" href="proyek.html?p=4">Lihat presentasi</a>
+      </div>
+      <div class="phones">
+        <span class="ring"></span><span class="ring r2"></span><span class="dots"></span>
+        <div class="fc fc1"><i></i><b></b><b></b></div>
+        <div class="fc fc2"><i class="ok"></i><b></b></div>
+        <div class="phone"><div class="screen"><img src="assets/proyek4.png" alt="Tampilan aplikasi proyek 4" onerror="this.remove()"><span>assets/<br>proyek4.png</span></div></div>
+      </div>
+    </article>
+
+    <article class="banner mob" style="--c1:#5A1A31;--c2:#9C4A64">
+      <div class="banner-text">
+        <p class="tags"><span>Mobile</span><span>MangoSort</span><span>IoT</span></p>
+        <h3>Aplikasi Mobile MangoSort</h3>
+        <p>Aplikasi Mango Sort merupakan aplikasi Sortir mangga, aplikasi ini berbasis mobile.</p>
+        <p class="result">Sept 2025 - Des 2025</p>
+        <a class="btn light" href="proyek.html?p=5">Lihat studi kasus</a>
+      </div>
+      <div class="phones">
+        <span class="ring"></span><span class="ring r2"></span><span class="dots"></span>
+        <div class="fc fc1"><i></i><b></b><b></b></div>
+        <div class="fc fc2"><i class="ok"></i><b></b></div>
+        <div class="phone"><div class="screen"><img src="assets/proyek5.png" alt="Tampilan aplikasi proyek 5" onerror="this.remove()"><span>assets/<br>proyek5.png</span></div></div>
+      </div>
+    </article>
+
+    <article class="banner flip" style="--c1:#1F3F45;--c2:#4F8088">
+      <div class="banner-text">
+        <p class="tags"><span>Website</span><span>DontBe-DO</span><span>Drop-Out</span></p>
+        <h3>Website DontBe-DO</h3>
+        <p>DontBe-DO (Don't Be Drop Out) dikembangkan sebagai aplikasi berbasis web yang memanfaatkan teknologi Machine Learning untuk memprediksi tingkat risiko drop-out mahasiswa.</p>
+        <p class="result">Feb 2026 - Jun 2026</p>
+        <a class="btn light" href="proyek.html?p=6">Lihat Detail</a>
+      </div>
+      <div class="devices">
+        <div class="browser">
+          <div class="bar"><i></i><i></i><i></i><span class="url">proyek-anda.com</span></div>
+          <div class="viewport" style="aspect-ratio:1844/853"><img src="assets/proyek6.png" alt="Tampilan website proyek 6" onerror="this.remove()"><span>assets/proyek6.png</span></div>
+        </div>
+      </div>
+    </article>
+
+     <article class="banner mob" style="--c1:#4A2542;--c2:#86507C">
+      <div class="banner-text">
+        <p class="tags"><span>Mobile</span><span>CoffeePaste</span><span>POS</span></p>
+        <h3>Aplikasi Pemesanan Coffee</h3>
+        <p>Aplikasi mobile untuk pelanggan Coffee Paste yang menyediakan layanan pemesanan produk secara digital, mulai dari melihat menu hingga proses checkout, dengan integrasi sistem Point of Sale (POS).</p>
+        <p class="result">Sept 2026 - Nov 2026</p>
+        <a class="btn light" href="proyek.html?p=7">Lihat Detail</a>
+      </div>
+      <div class="phones">
+        <span class="ring"></span><span class="ring r2"></span><span class="dots"></span>
+        <div class="fc fc1"><i></i><b></b><b></b></div>
+        <div class="fc fc2"><i class="ok"></i><b></b></div>
+        <div class="phone"><div class="screen"><img src="assets/proyek7.jpg" alt="Tampilan aplikasi proyek 7" onerror="this.remove()"><span>assets/<br>proyek7.jpg</span></div></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ========== PENDIDIKAN ========== -->
+  <section id="pendidikan">
+    <h2>Pendidikan</h2>
+    <div class="edu">
+      <div class="meta">2023 – sekarang</div>
+      <div><h3>D4 Teknik Informatika, Politeknik Negeri Jember</h3><p>IPK 3,70 / 4,00.</p></div>
+    </div>
+    <div class="edu">
+      <div class="meta">2019 – 2022</div>
+      <div><h3>SMA Negeri 1 Nglames</h3><p>Menyelesaikan pendidikan menengah atas dengan jurusan Ilmu Pengetahuan Alam.</p></div>
+    </div>
+  </section>
+
+  <!-- ========== KEAHLIAN ========== -->
+  <section id="keahlian">
+    <h2>Keahlian dan penghargaan</h2>
+    <div class="bento">
+      <div class="box wide"><h3>Keahlian Teknis</h3><p>Flutter, Dart, HTML, PHP, Java, Python, Laravel, MySQL, REST API, UI/UX Design, dan Black Box Testing.</p></div>
+      <div class="box"><h3>Tools & Technologies</h3><p>Microsoft Excel, Canva, Visual Studio Code, Figma, GitHub, dan Firebase.</p></div>
+      <div class="box"><h3>Keahlian interpersonal</h3><p>Teamwork, Communication, problem solving, Adaptability, Manajemen waktu</p></div>
+      <div class="box"><h3>Bahasa</h3><p>Bahasa Indonesia (Native), English (Basic/Intermediate sesuai kemampuan).</p></div>
+      <div class="box"><h3>Sertifikat dan penghargaan</h3><p>AI Engineer – PIJAK x IBM SkillsBuild x Dicoding, </p></div>
+    </div>
+  </section>
+
+  <!-- ========== KONTAK ========== -->
+  <section id="kontak">
+    <div class="cta">
+      <h2>Mari berkolaborasi</h2>
+      <p>Tertarik berdiskusi atau mengajak saya bergabung? Hubungi saya lewat:</p>
+      <div class="actions">
+        <!-- GANTI: email, link LinkedIn, dan nomor WhatsApp (format 62 tanpa 0 di depan) di tiga tombol berikut -->
+        <a class="btn light" href="mailto:ayupramudita63@email.com?subject=Halo%2C%20saya%20melihat%20portofolio%20Anda">Email</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/ayu-pramudita-10431a30b" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn outline" href="https://wa.me/6283850906997?text=Halo%2C%20saya%20melihat%20portofolio%20Anda" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© <span id="yr"></span> Nama Lengkap Anda</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
